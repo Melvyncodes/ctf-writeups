@@ -1,4 +1,4 @@
-import {cases, judge, record} from './cases.mjs';
+import {cases, judge, record} from './cases.mjs?v=7';
 const byId = id => document.getElementById(id);
 let active = 0;
 let solved = new Set();
