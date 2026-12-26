@@ -30,8 +30,13 @@ byId('attempt').onsubmit = event => {
   event.preventDefault();
   const verdict = judge(cases[active], byId('guess').value);
   solved = record(solved, active, verdict);
+  const tab=byId('tabs').children[active];
+  tab.toggleAttribute('data-solved',solved.has(active));
+  tab.setAttribute('aria-label',cases[active].title+(solved.has(active)?', solved':''));
   byId('feedback').textContent = {empty:'Enter an answer first.', correct:'Correct. The evidence supports your answer.', retry:'Try again, or open the hint.'}[verdict];
   byId('progress').textContent = solved.size + ' / ' + cases.length + ' solved';
 };
 byId('progress').textContent = '0 / ' + cases.length + ' solved';
 showCase(0);
+
+
