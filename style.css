@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Jost:wght@400;500;600;700&display=swap");
 *{box-sizing:border-box}body{margin:0;background:#FFF6E9;color:#391826;font:1rem/1.55 "Source Sans 3",system-ui,sans-serif}header,main{max-width:66rem;margin:auto;padding:2rem}header{border-bottom:5px double #704B4C}h1,h2,summary{font-family:"Baskervville",Georgia,serif}h1{font-size:clamp(3rem,8vw,6rem);line-height:1;margin:.3em 0;color:#800020}main{display:grid;grid-template-columns:14rem 1fr;gap:3rem}aside h2{font-size:1.15rem}nav{display:grid}button,input{font:inherit;padding:.55rem .8rem}nav button{text-align:left;background:transparent;border:0;border-bottom:1px solid #704B4C;color:inherit}button{cursor:pointer}nav [aria-pressed=true],form button{background:#800020;color:white}article{min-width:0}article h2{font-size:2rem;margin:0}pre{white-space:pre-wrap;background:white;padding:1.4rem;border-left:4px solid #704B4C;line-height:1.8;font-size:.9rem}label{display:block;font-weight:bold}form div{display:flex;gap:.4rem}input{min-width:0;width:13rem}form button{border:0}details{padding:.7rem 0;border-top:1px solid #704B4C}summary{cursor:pointer;font-size:1.2rem}#feedback{min-height:1.5rem}@media(max-width:650px){header,main{padding:1.2rem}main{display:block}aside{margin-bottom:2rem}}
 :focus-visible{outline:3px solid #391826;outline-offset:3px}.notice{max-width:62rem;margin:1rem auto;padding:1rem}pre{overflow-wrap:anywhere}
 
@@ -53,4 +54,23 @@ main{gap:2rem}
 
 
 
+}
+
+/* Cormorant Garamond headings and Jost interface */
+:root {
+  --display-face: "Cormorant Garamond", Georgia, serif;
+  --reading-face: "Jost", system-ui, sans-serif;
+}
+html, body, body :is(button, input, select, label, legend, summary, dt, dd, footer) {font-family:var(--reading-face)}
+body :is(h1,h2,h3) {font-family:var(--display-face);font-weight:700;line-height:1.14}
+body header h1, body #home h1, body .mast h1, body .hero h1 {letter-spacing:-.015em;line-height:1.12;font-weight:700}
+body h2, body h3 {letter-spacing:-.015em;text-wrap:balance}
+body :is(button,legend) {font-weight:700}
+body :is(td,dd,output) {font-variant-numeric:tabular-nums}
+
+
+
+@media(max-width:40rem){
+  body :is(h1,h2,h3,button,label){overflow-wrap:anywhere}
+  body :is(input,textarea,select){font-size:1rem}
 }
